@@ -218,12 +218,15 @@ const Contact = () => {
 
         <div className="contact-left reveal">
           <div className="contact-links">
-            <a href="mailto:tebmendoza@proton.me" className="contact-link-item">
+            <a
+              href="mailto:steveflorenzm@gmail.com"
+              className="contact-link-item"
+            >
               <div className="contact-link-icon">
                 <MdEmail />
               </div>
               <div>
-                tebmendoza@proton.me
+                steveflorenzm@gmail.com
                 <span className="contact-link-meta">EMAIL</span>
               </div>
               <span className="contact-link-arrow">→</span>
